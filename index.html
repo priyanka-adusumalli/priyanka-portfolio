@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanka Portfolio</title>
+    <link rel="stylesheet" href="landingpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Priyanka Dev</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in">
+        <h1>I Build Professional Landing Pages</h1>
+        <p>Helping small businesses grow online</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services fade-in">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="box">
+                <h3>Landing Page Designing</h3>
+                <p>Modern responsive business websites.</p>
+            </div>
+
+            <div class="box">
+                <h3>Web Development</h3>
+                <p>Custom solutions for small businesses.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web developer helping small businesses
+            build modern and responsive landing pages that convert visitors into customers.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="fade-in ">
+        <h2>Contact Me</h2>
+        <p>Call: 9392941084</p>
+        <p>Email: priyankagattu412@gmail.com</p>
+    </section>
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Fill the form below and I’ll get back to you.</p>
+
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+
+    <input type="hidden" name="access_key" value="73c6f2fd-2e9e-4a7a-95e1-c8909d2141fe">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+
+    <select name="service" required>
+        <option value="">Select Service</option>
+        <option value="Landing Page Designing">Landing Page Designing</option>
+        <option value="Web Development">Web Development</option>
+    </select>
+
+    <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+
+    <button type="submit">Send Inquiry</button>
+
+</form>
+</section>
+<script src="landingpage.js"></script>
+<a href="https://wa.me/919392941084?text=Hi%20Priyanka,%20I%20am%20interested%20in%20your%20services"
+   class="whatsapp-float"
+   target="_blank">
+   <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html>
